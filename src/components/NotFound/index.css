@@ -1,0 +1,31 @@
+/* src/components/NotFound/index.css */
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #000000;
+  padding: 20px;
+}
+
+.not-found-img {
+  width: 400px;
+  max-width: 90%;
+  margin-bottom: 30px;
+}
+
+.not-found-heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.not-found-description {
+  color: #7e858e;
+  font-family: 'Roboto';
+  font-size: 16px;
+  text-align: center;
+}
